@@ -34,6 +34,7 @@
 - 左侧设备面板：路由器、交换机、PC、服务器
 - 拖拽或点击添加设备到画布
 - 支持拖动设备、Auto/Copper/Serial 连线、删除设备或链路
+- 端口数量：路由器 12 个 GE + 8 个 Serial，交换机 48 个 GE，PC/服务器 4 个以太网口
 - 点击设备打开 CLI；支持 system-view、sysname、vlan、interface、ip address、undo shutdown、port link-type、port default vlan、ip route-static、display、ping 等命令
 - 支持 `启动` / `停止` 设备、保存拓扑、加载拓扑、示例拓扑
 - 不进行完整协议仿真，只做轻量拓扑与命令行练习

@@ -101,11 +101,11 @@
   function portCandidates(device, linkType) {
     if (linkType === 'serial') {
       if (device.type !== 'router') return [];
-      return ['Serial0/0/0', 'Serial1/0/0', 'Serial2/0/0', 'Serial3/0/0'];
+      return Array.from({ length: 8 }, (_, i) => `Serial${Math.floor(i / 4)}/0/${i % 4}`);
     }
-    if (device.type === 'router') return ['GE0/0/0', 'GE0/0/1', 'GE0/0/2', 'GE0/0/3'];
-    if (device.type === 'switch') return Array.from({ length: 24 }, (_, i) => `GE0/0/${i + 1}`);
-    return ['eth0'];
+    if (device.type === 'router') return Array.from({ length: 12 }, (_, i) => `GE0/0/${i}`);
+    if (device.type === 'switch') return Array.from({ length: 48 }, (_, i) => `GE0/0/${i + 1}`);
+    return ['eth0', 'eth1', 'eth2', 'eth3'];
   }
 
   function freePort(device, linkType) {
