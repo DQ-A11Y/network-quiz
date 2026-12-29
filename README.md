@@ -22,9 +22,21 @@
 ## 手机访问
 
 > 当前发布地址：<https://dq-a11y.github.io/network-quiz/>  
+> 网络实验室：<https://dq-a11y.github.io/network-quiz/lab.html>  
 > GitHub 仓库：<https://github.com/DQ-A11Y/network-quiz>
 
 如果手机访问不了 github.io，可更换网络或开启代理。
+
+## 网络实验室（简化 eNSP 风格）
+
+[打开网络实验室](lab.html)
+
+- 左侧设备面板：路由器、交换机、PC、服务器
+- 拖拽或点击添加设备到画布
+- 支持拖动设备、Auto/Copper/Serial 连线、删除设备或链路
+- 点击设备打开 CLI；支持 system-view、sysname、vlan、interface、ip address、undo shutdown、port link-type、port default vlan、ip route-static、display、ping 等命令
+- 支持 `启动` / `停止` 设备、保存拓扑、加载拓扑、示例拓扑
+- 不进行完整协议仿真，只做轻量拓扑与命令行练习
 
 ## CLI 用法
 

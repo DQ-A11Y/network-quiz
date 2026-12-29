@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#dfeaf5">
+  <title>NetLab 网络实验室</title>
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+  <div class="lab-app">
+    <header class="lab-topbar">
+      <div class="lab-brand">
+        <span class="lab-logo">N</span>
+        <div>
+          <strong>NetLab 网络实验室</strong>
+          <small>简化 eNSP · 拓扑 / 连线 / CLI</small>
+        </div>
+      </div>
+      <div class="lab-top-title" id="topologyTitle">新建拓扑</div>
+      <div class="lab-actions">
+        <button class="toolbar-btn" id="newBtn" type="button">新建</button>
+        <button class="toolbar-btn" id="sampleBtn" type="button">示例拓扑</button>
+        <button class="toolbar-btn" id="saveBtn" type="button">保存</button>
+        <button class="toolbar-btn" id="loadBtn" type="button">加载</button>
+        <button class="toolbar-btn danger" id="deleteBtn" type="button">删除</button>
+        <button class="toolbar-btn green" id="startBtn" type="button">启动</button>
+        <button class="toolbar-btn red" id="stopBtn" type="button">停止</button>
+        <a class="toolbar-btn link" href="index.html">返回刷题</a>
+      </div>
+    </header>
+
+    <div class="lab-body">
+      <aside class="lab-palette">
+        <div class="palette-section">
+          <h2>设备</h2>
+          <div class="palette-grid">
+            <button class="palette-device" draggable="true" data-type="router" type="button">
+              <span class="palette-icon icon-router"></span>
+              <span>路由器</span>
+            </button>
+            <button class="palette-device" draggable="true" data-type="switch" type="button">
+              <span class="palette-icon icon-switch"></span>
+              <span>交换机</span>
+            </button>
+            <button class="palette-device" draggable="true" data-type="pc" type="button">
+              <span class="palette-icon icon-pc"></span>
+              <span>PC</span>
+            </button>
+            <button class="palette-device" draggable="true" data-type="server" type="button">
+              <span class="palette-icon icon-server"></span>
+              <span>服务器</span>
+            </button>
+          </div>
+          <p class="palette-tip">拖拽设备到画布，或直接点击添加。</p>
+        </div>
+
+        <div class="palette-section">
+          <h2>连线</h2>
+          <div class="link-tools">
+            <button class="link-tool active" data-tool="select" type="button">选择</button>
+            <button class="link-tool" data-tool="auto" type="button">Auto</button>
+            <button class="link-tool" data-tool="copper" type="button">Copper</button>
+            <button class="link-tool" data-tool="serial" type="button">Serial</button>
+          </div>
+          <p class="palette-tip">选择连线类型后，依次点击两台设备。</p>
+        </div>
+
+        <div class="palette-section selection-box">
+          <h2>当前选中</h2>
+          <p id="selectionInfo">未选择设备</p>
+          <p class="palette-tip" id="toolHint">当前工具：选择 / 移动</p>
+        </div>
+
+        <div class="palette-section">
+          <h2>操作提示</h2>
+          <div class="lab-help">
+            <p>· 点击设备后，右侧出现该设备 CLI。</p>
+            <p>· 设备可拖动，连线会自动跟随。</p>
+            <p>· 双击设备可快速聚焦 CLI。</p>
+            <p>· Delete 删除选中的设备或连线。</p>
+            <p>· router/switch 支持 <code>system-view</code>、<code>vlan</code>、<code>ip address</code> 等。</p>
+          </div>
+        </div>
+      </aside>
+
+      <main class="lab-workspace">
+        <div class="canvas-toolbar">
+          <span class="canvas-badge"><i class="status-dot"></i>仿真画布</span>
+          <span id="canvasSummary">0 台设备 · 0 条链路</span>
+          <span class="canvas-hint">双击设备打开 CLI；拖动设备调整位置</span>
+        </div>
+        <div class="lab-canvas-wrap" id="canvasWrap">
+          <div class="lab-canvas" id="labCanvas">
+            <svg class="link-layer" id="linkLayer" aria-hidden="true"></svg>
+            <div class="device-layer" id="deviceLayer"></div>
+          </div>
+        </div>
+      </main>
+
+      <aside class="lab-console">
+        <div class="console-head">
+          <div class="console-head-left">
+            <span class="console-led"></span>
+            <strong id="consoleTitle">CLI</strong>
+          </div>
+          <button class="console-clear" id="clearConsole" type="button">清空</button>
+        </div>
+        <div class="console-output" id="consoleOutput"></div>
+        <form class="console-form" id="consoleForm" autocomplete="off">
+          <span class="console-prompt" id="consolePrompt">NetLab&gt;</span>
+          <input id="consoleInput" type="text" spellcheck="false" placeholder="点击设备后输入命令">
+        </form>
+      </aside>
+    </div>
+
+    <footer class="lab-footer">
+      <span>NetLab 网络实验室 · 简化仿真，用于计算机网络复习。</span>
+      <span id="footerStatus">就绪</span>
+    </footer>
+  </div>
+  <div class="lab-toast" id="labToast"></div>
+  <script src="lab.js"></script>
+</body>
+</html>
