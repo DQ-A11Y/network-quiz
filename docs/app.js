@@ -83,6 +83,7 @@
     if (question.origin === '扩展题库') return '<span class="chip extra">扩展题</span>';
     if (question.origin === '操作复习题') return '<span class="chip extra">操作复习</span>';
     if (question.origin === '网络复习') return '<span class="chip extra">网络复习</span>';
+    if (question.origin === '练习题') return '<span class="chip extra">练习题</span>';
     return '';
   }
 
@@ -845,7 +846,7 @@
     termWrite('可用命令：', 'muted');
     termWrite('  help / ?                    显示命令列表');
     termWrite('  topo                        查看拓扑设备与题目数量');
-    termWrite('  use <pc|sw|r|srv|lab|all>   切换知识域');
+    termWrite('  use <pc|sw|r|srv|lab|exam|all>   切换知识域');
     termWrite('  type <single|multi|judge|fill|subjective|all>  切换题型');
     termWrite('  start [数量|all]            按当前筛选开始练习');
     termWrite('  next / prev                 下一题 / 上一题');
@@ -859,13 +860,13 @@
 
   function terminalUse(value) {
     const v = String(value || '').toLowerCase();
-    const map = { pc: 1, sw: 2, r: 3, srv: 4, lab: 5 };
+    const map = { pc: 1, sw: 2, r: 3, srv: 4, lab: 5, exam: 6 };
     let order;
     if (v === 'all') order = 'all';
     else if (map[v]) order = String(map[v]);
-    else if (/^[1-5]$/.test(v)) order = v;
+    else if (/^[1-6]$/.test(v)) order = v;
     else {
-      termWrite('设备不存在。可用：pc / sw / r / srv / lab / all');
+      termWrite('设备不存在。可用：pc / sw / r / srv / lab / exam / all');
       return;
     }
     state.settings.scope = order;

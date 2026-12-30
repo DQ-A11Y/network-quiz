@@ -771,15 +771,18 @@ select option { background: #08172b; color: var(--text); }
 .node-r { left: 69%; top: 27%; }
 .node-srv { left: 83%; top: 65%; }
 .node-lab { left: 43%; top: 76%; }
+.node-exam { left: 17%; top: 77%; }
 .node-pc .node-ico { color: #7dd3fc; }
 .node-sw { --node-color: #34d399; }
 .node-r { --node-color: #fbbf24; }
 .node-srv { --node-color: #c084fc; }
 .node-lab { --node-color: #fb7185; }
+.node-exam { --node-color: #38bdf8; }
 .node-sw .node-ico { color: #6ee7b7; border-color: #1d6f58; }
 .node-r .node-ico { color: #fcd34d; border-color: #7a5a16; }
 .node-srv .node-ico { color: #d8b4fe; border-color: #6d4a9e; }
 .node-lab .node-ico { color: #fda4af; border-color: #8a3347; }
+.node-exam .node-ico { color: #7dd3fc; border-color: #1e5b78; }
 .topology-side { display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
 .topo-legend { display: flex; flex-wrap: wrap; gap: 8px 14px; color: #7992af; font-size: 11px; }
 .topo-legend span { display: inline-flex; align-items: center; gap: 5px; }

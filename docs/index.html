@@ -15,7 +15,7 @@
         <span class="brand-mark">N</span>
         <span class="brand-copy">
           <strong>NetLab 刷题台</strong>
-          <small>计算机网络期末复习 · 225 题 · eNSP 风格</small>
+          <small>计算机网络期末复习 · 280 题 · eNSP 风格</small>
         </span>
       </button>
       <nav class="nav" aria-label="主导航">
@@ -32,13 +32,13 @@
         <section class="hero">
           <div class="hero-copy">
             <span class="eyebrow">NETWORK LAB · LOCAL STORAGE · GITHUB PAGES</span>
-            <h1>把 <span id="heroTotal">225</span> 道网络题<br><em>在拓扑和命令行里刷完</em></h1>
-            <p class="hero-desc">从 PC1、SW1、R1、SRV 到 LAB，按知识域进入练习。支持单选、多选、判断、填空、主观题，带答案与详解；下方 CLI 控制台可以用命令切题、开练、看答案。</p>
+            <h1>把 <span id="heroTotal">280</span> 道网络题<br><em>在拓扑和命令行里刷完</em></h1>
+            <p class="hero-desc">从 PC1、SW1、R1、SRV、LAB 到 EXAM，按知识域进入练习。支持单选、多选、判断、填空、主观题，带答案与详解；下方 CLI 控制台可以用命令切题、开练、看答案。</p>
             <div class="hero-actions">
               <button class="btn btn-primary btn-large" id="heroStartBtn" type="button">开始刷题</button>
               <button class="btn btn-ghost btn-large" id="heroRandomBtn" type="button">随机 20 题</button>
             </div>
-            <p class="hero-footnote">题库来源：《计算机网络期末复习 225 题答案详解》 · 本机进度保存在浏览器</p>
+            <p class="hero-footnote">题库来源：《计算机网络期末复习 225 题答案详解》与《计算机网络》练习题 55 题 · 本机进度保存在浏览器</p>
           </div>
           <aside class="hero-card card">
             <div class="ring" id="homeRing" style="--progress:0">
@@ -48,7 +48,7 @@
               </div>
             </div>
             <div class="hero-mini-grid">
-              <div class="mini-stat"><strong id="homePracticed">0</strong><span>已练 / <span id="practicedTotal">225</span></span></div>
+              <div class="mini-stat"><strong id="homePracticed">0</strong><span>已练 / <span id="practicedTotal">280</span></span></div>
               <div class="mini-stat"><strong id="homeWrong">0</strong><span>错题</span></div>
               <div class="mini-stat"><strong id="homeFav">0</strong><span>收藏</span></div>
             </div>
@@ -71,6 +71,7 @@
                 <line x1="500" y1="110" x2="555" y2="230"></line>
                 <line x1="360" y1="135" x2="320" y2="245"></line>
                 <line x1="120" y1="110" x2="110" y2="250"></line>
+                <line x1="180" y1="280" x2="250" y2="280"></line>
                 <text x="155" y="80">GE0/0/1</text>
                 <text x="365" y="78">GE0/0/0</text>
                 <text x="505" y="175">GE0/0/2</text>
@@ -91,6 +92,9 @@
               <button class="topo-node node-lab" data-order="5" type="button">
                 <span class="node-ico">LAB</span><strong>LAB</strong><small>设备配置 · 20题</small>
               </button>
+              <button class="topo-node node-exam" data-order="6" type="button">
+                <span class="node-ico">EXAM</span><strong>EXAM</strong><small>综合练习 · 55题</small>
+              </button>
             </div>
             <div class="topology-side">
               <div class="topo-legend">
@@ -104,7 +108,7 @@
               </div>
               <div class="topo-cmd">
                 <span class="cmd-prompt">NetLab&gt;</span>
-                <span>help / use pc|sw|r|srv|lab / start 20</span>
+                <span>help / use pc|sw|r|srv|lab|exam / start 20</span>
               </div>
             </div>
           </div>
@@ -146,7 +150,7 @@
         </section>
 
         <section class="stats-grid">
-          <article class="stat-card card"><span class="stat-icon blue">题</span><div><strong id="statTotal">225</strong><span>题库总量</span></div></article>
+          <article class="stat-card card"><span class="stat-icon blue">题</span><div><strong id="statTotal">280</strong><span>题库总量</span></div></article>
           <article class="stat-card card"><span class="stat-icon green">✓</span><div><strong id="statPracticed">0</strong><span>已练题数</span></div></article>
           <article class="stat-card card"><span class="stat-icon orange">错</span><div><strong id="statWrong">0</strong><span>错题数量</span></div></article>
           <article class="stat-card card"><span class="stat-icon purple">★</span><div><strong id="statFav">0</strong><span>收藏数量</span></div></article>
@@ -158,7 +162,7 @@
               <span class="eyebrow">DEVICE KNOWLEDGE DOMAINS</span>
               <h2>设备知识域</h2>
             </div>
-            <span class="section-hint" id="chapterHint">共 5 个知识域</span>
+            <span class="section-hint" id="chapterHint">共 6 个知识域</span>
           </div>
           <div class="chapter-grid" id="chapterGrid"></div>
         </section>

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "计算机网络期末复习 · 225题",
+    "title": "计算机网络期末复习 · 280题",
     "subtitle": "NetLab 刷题台 · eNSP 风格",
-    "total": 225,
+    "total": 280,
     "chapters": [
       {
         "id": "pc",
@@ -78,24 +78,39 @@
           "填空题": 2,
           "主观题": 18
         }
+      },
+      {
+        "id": "exam",
+        "name": "综合练习",
+        "label": "EXAM · 综合练习",
+        "short": "EXAM",
+        "order": 6,
+        "hint": "《计算机网络》练习题 55 题：单选、多选、判断与填空",
+        "count": 55,
+        "types": {
+          "单选题": 30,
+          "多选题": 5,
+          "判断题": 10,
+          "填空题": 10
+        }
       }
     ],
     "types": [
       {
         "name": "单选题",
-        "count": 100
+        "count": 130
       },
       {
         "name": "多选题",
-        "count": 30
+        "count": 35
       },
       {
         "name": "判断题",
-        "count": 50
+        "count": 60
       },
       {
         "name": "填空题",
-        "count": 20
+        "count": 30
       },
       {
         "name": "主观题",
@@ -8578,6 +8593,2145 @@
       "image": "",
       "images": [],
       "source_id": "NET-225"
+    },
+    {
+      "id": 226,
+      "seq": 226,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第1题",
+      "stem": "子网掩码里面的“1”对应的IP地址部分为",
+      "options": [
+        {
+          "key": "A",
+          "text": "网络号"
+        },
+        {
+          "key": "B",
+          "text": "主机号"
+        },
+        {
+          "key": "C",
+          "text": "机器号"
+        },
+        {
+          "key": "D",
+          "text": "广播号"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "子网掩码中连续的 1 对应网络位，0 对应主机位，因此 1 覆盖的是网络号部分。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-001"
+    },
+    {
+      "id": 227,
+      "seq": 227,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第2题",
+      "stem": "路由器中时刻维持着一张表，所有报文的发送和转发都通过查找这张表从相应端口发送。这个表是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "MAC 表"
+        },
+        {
+          "key": "B",
+          "text": "路由表"
+        },
+        {
+          "key": "C",
+          "text": "地址表"
+        },
+        {
+          "key": "D",
+          "text": "链路表"
+        }
+      ],
+      "answer": "B",
+      "answer_keys": [
+        "B"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "路由器维护路由表，根据目的网络查找下一跳并从相应接口转发报文。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-002"
+    },
+    {
+      "id": 228,
+      "seq": 228,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第3题",
+      "stem": "下列物理地址格式正确的是（）",
+      "options": [
+        {
+          "key": "A",
+          "text": "00-0C-0A-35-67-54"
+        },
+        {
+          "key": "B",
+          "text": "00-0H-0A-35-67-54"
+        },
+        {
+          "key": "C",
+          "text": "00-0H-0A-35-67-0K"
+        },
+        {
+          "key": "D",
+          "text": "00-00-0A-35-67-0K"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "MAC 地址由 6 段两位十六进制数组成，只有 A 完全符合格式。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-003"
+    },
+    {
+      "id": 229,
+      "seq": 229,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第4题",
+      "stem": "POP3服务器用来（ ）邮件。",
+      "options": [
+        {
+          "key": "A",
+          "text": "接收"
+        },
+        {
+          "key": "B",
+          "text": "发送"
+        },
+        {
+          "key": "C",
+          "text": "接收和发送"
+        },
+        {
+          "key": "D",
+          "text": "以上均错"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "POP3 用于从邮件服务器接收邮件；SMTP 用于发送邮件。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-004"
+    },
+    {
+      "id": 230,
+      "seq": 230,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第5题",
+      "stem": "世界上第一个计算机网络是（ ） 。",
+      "options": [
+        {
+          "key": "A",
+          "text": "ARPANET"
+        },
+        {
+          "key": "B",
+          "text": "ChinaNet"
+        },
+        {
+          "key": "C",
+          "text": "Internet"
+        },
+        {
+          "key": "D",
+          "text": "D.CERNET"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "ARPANET 是世界上第一个分组交换计算机网络。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-005"
+    },
+    {
+      "id": 231,
+      "seq": 231,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第6题",
+      "stem": "TCP/IP协议是Internet中计算机之间通信所必须共同遵循的一种（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "信息资源"
+        },
+        {
+          "key": "B",
+          "text": "通信规定"
+        },
+        {
+          "key": "C",
+          "text": "软件"
+        },
+        {
+          "key": "D",
+          "text": "硬件"
+        }
+      ],
+      "answer": "B",
+      "answer_keys": [
+        "B"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "TCP/IP 是 Internet 中计算机通信共同遵循的协议/通信规定。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-006"
+    },
+    {
+      "id": 232,
+      "seq": 232,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第7题",
+      "stem": "能比较彻底地解决 IP 地址耗尽的问题的措施的是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "采用无类别编址 CIDR"
+        },
+        {
+          "key": "B",
+          "text": "NAT转换"
+        },
+        {
+          "key": "C",
+          "text": "引入IPv6"
+        },
+        {
+          "key": "D",
+          "text": "使用移动IP"
+        }
+      ],
+      "answer": "C",
+      "answer_keys": [
+        "C"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "IPv6 拥有巨大的地址空间，是解决 IPv4 地址耗尽的根本措施；CIDR、NAT 只能缓解。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-007"
+    },
+    {
+      "id": 233,
+      "seq": 233,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第8题",
+      "stem": "交换机工作在（）层",
+      "options": [
+        {
+          "key": "A",
+          "text": "网络层"
+        },
+        {
+          "key": "B",
+          "text": "传输层"
+        },
+        {
+          "key": "C",
+          "text": "物理层"
+        },
+        {
+          "key": "D",
+          "text": "数据链路层"
+        }
+      ],
+      "answer": "D",
+      "answer_keys": [
+        "D"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "交换机根据 MAC 地址转发帧，工作在数据链路层。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-008"
+    },
+    {
+      "id": 234,
+      "seq": 234,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第9题",
+      "stem": "HTTP协议使用的端口号是",
+      "options": [
+        {
+          "key": "A",
+          "text": "80"
+        },
+        {
+          "key": "B",
+          "text": "23"
+        },
+        {
+          "key": "C",
+          "text": "25"
+        },
+        {
+          "key": "D",
+          "text": "21"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "HTTP 默认使用 TCP 80 端口。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-009"
+    },
+    {
+      "id": 235,
+      "seq": 235,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第10题",
+      "stem": "政府部门的网址通常以（）结尾",
+      "options": [
+        {
+          "key": "A",
+          "text": "com"
+        },
+        {
+          "key": "B",
+          "text": "net"
+        },
+        {
+          "key": "C",
+          "text": "edu"
+        },
+        {
+          "key": "D",
+          "text": "gov"
+        }
+      ],
+      "answer": "D",
+      "answer_keys": [
+        "D"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "gov 是政府机构域名后缀；com 为商业，net 为网络，edu 为教育。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-010"
+    },
+    {
+      "id": 236,
+      "seq": 236,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第11题",
+      "stem": "A类IP地址将主机借16位给网络后，子网掩码是",
+      "options": [
+        {
+          "key": "A",
+          "text": "333.333.333.333"
+        },
+        {
+          "key": "B",
+          "text": "255.255.255.0"
+        },
+        {
+          "key": "C",
+          "text": "255.255.0.0"
+        },
+        {
+          "key": "D",
+          "text": "444.0.0.0"
+        }
+      ],
+      "answer": "B",
+      "answer_keys": [
+        "B"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "A 类地址默认掩码为 /8，再借 16 位后网络前缀为 /24，即 255.255.255.0。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-011"
+    },
+    {
+      "id": 237,
+      "seq": 237,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第12题",
+      "stem": "双绞线分为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "基带和窄带"
+        },
+        {
+          "key": "B",
+          "text": "粗和细"
+        },
+        {
+          "key": "C",
+          "text": "屏蔽和非屏蔽"
+        },
+        {
+          "key": "D",
+          "text": "基带和宽带"
+        }
+      ],
+      "answer": "C",
+      "answer_keys": [
+        "C"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "双绞线按是否带屏蔽层分为屏蔽双绞线（STP）和非屏蔽双绞线（UTP）。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-012"
+    },
+    {
+      "id": 238,
+      "seq": 238,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第13题",
+      "stem": "在华为路由器上使用什么快捷键可以补全命令（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tab 键"
+        },
+        {
+          "key": "B",
+          "text": "？键"
+        },
+        {
+          "key": "C",
+          "text": "回车键"
+        },
+        {
+          "key": "D",
+          "text": "Ctrl ＋ C 键"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "华为 VRP 命令行中，Tab 键用于补全命令或关键字。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-013"
+    },
+    {
+      "id": 239,
+      "seq": 239,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第14题",
+      "stem": "计算机网络中实现互联的计算机之间的工作关系是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "相互独立"
+        },
+        {
+          "key": "B",
+          "text": "并行"
+        },
+        {
+          "key": "C",
+          "text": "相互制约"
+        },
+        {
+          "key": "D",
+          "text": "串行"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "互联的计算机保持自治，彼此之间是相互独立的工作关系。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-014"
+    },
+    {
+      "id": 240,
+      "seq": 240,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第15题",
+      "stem": "若某台计算机的 IP 地址是 192.168.8.20，子网掩码是 255.255.255.0，则网络号和主机号分别是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "网络号：199；主机号：168.8.20"
+        },
+        {
+          "key": "B",
+          "text": "网络号：192.168；主机号：8.20"
+        },
+        {
+          "key": "C",
+          "text": "网络号：192.168.8；主机号：20"
+        },
+        {
+          "key": "D",
+          "text": "网络号：255.255.255；主机号：0"
+        }
+      ],
+      "answer": "C",
+      "answer_keys": [
+        "C"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "192.168.8.20/24 的前 24 位为网络号 192.168.8，最后 8 位为主机号 20。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-015"
+    },
+    {
+      "id": 241,
+      "seq": 241,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第16题",
+      "stem": "在 IPv4 环境中，路由器根据（ ）在不同的路由器接口之间转发数据报。",
+      "options": [
+        {
+          "key": "A",
+          "text": "目的网络地址"
+        },
+        {
+          "key": "B",
+          "text": "源网络地址"
+        },
+        {
+          "key": "C",
+          "text": "源MAC 地址"
+        },
+        {
+          "key": "D",
+          "text": "公认端口目的地址"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "IPv4 路由器按目的网络地址查表，在接口之间转发数据报。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-016"
+    },
+    {
+      "id": 242,
+      "seq": 242,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第17题",
+      "stem": "为了保证连接的可靠建立，TCP 通常采用（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "三次握手机制"
+        },
+        {
+          "key": "B",
+          "text": "窗口控制机制"
+        },
+        {
+          "key": "C",
+          "text": "自动重发机制"
+        },
+        {
+          "key": "D",
+          "text": "端口机制"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "TCP 使用三次握手建立连接，以保证连接建立的可靠性。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-017"
+    },
+    {
+      "id": 243,
+      "seq": 243,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第18题",
+      "stem": "在Internet上浏览时，浏览器和WWW服务器之间传输网页使用的协议是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "SMTP"
+        },
+        {
+          "key": "B",
+          "text": "HTTP"
+        },
+        {
+          "key": "C",
+          "text": "FTP"
+        },
+        {
+          "key": "D",
+          "text": "Telnet"
+        }
+      ],
+      "answer": "B",
+      "answer_keys": [
+        "B"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "浏览器与 WWW 服务器之间传输网页使用 HTTP 协议。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-018"
+    },
+    {
+      "id": 244,
+      "seq": 244,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第19题",
+      "stem": "在不同网络节点的对等层之间的通信需要（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "模块接口"
+        },
+        {
+          "key": "B",
+          "text": "对等层协议"
+        },
+        {
+          "key": "C",
+          "text": "电信号"
+        },
+        {
+          "key": "D",
+          "text": "传输介质"
+        }
+      ],
+      "answer": "B",
+      "answer_keys": [
+        "B"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "不同节点的对等层之间通过相同的对等层协议进行逻辑通信。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-019"
+    },
+    {
+      "id": 245,
+      "seq": 245,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第20题",
+      "stem": "将物理信道总频带分割成若干个子信道，每个子信道传输一路信号，这就是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "同步时分多路复用"
+        },
+        {
+          "key": "B",
+          "text": "波分多路复用"
+        },
+        {
+          "key": "C",
+          "text": "异步时分多路复用"
+        },
+        {
+          "key": "D",
+          "text": "频分多路复用"
+        }
+      ],
+      "answer": "D",
+      "answer_keys": [
+        "D"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "把总频带分割成多个子信道、每个子信道传输一路信号，是频分多路复用（FDM）。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-020"
+    },
+    {
+      "id": 246,
+      "seq": 246,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第21题",
+      "stem": "采用 CSMA/CD 介质访问控制方法的局域网适用于办公自动化环境。这类局域网在（ ）网络通信负荷情况下表现出较好的吞吐率与延迟特性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "较高"
+        },
+        {
+          "key": "B",
+          "text": "较低"
+        },
+        {
+          "key": "C",
+          "text": "中等"
+        },
+        {
+          "key": "D",
+          "text": "不限定"
+        }
+      ],
+      "answer": "B",
+      "answer_keys": [
+        "B"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "CSMA/CD 在轻负载时冲突概率低，吞吐率和时延特性较好；重负载时性能明显下降。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-021"
+    },
+    {
+      "id": 247,
+      "seq": 247,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第22题",
+      "stem": "图中显示的所有设备均为出厂默认设置。图示拓扑代表（ ）个广播域",
+      "options": [
+        {
+          "key": "A",
+          "text": "3"
+        },
+        {
+          "key": "B",
+          "text": "4"
+        },
+        {
+          "key": "C",
+          "text": "5"
+        },
+        {
+          "key": "D",
+          "text": "7"
+        }
+      ],
+      "answer": "B",
+      "answer_keys": [
+        "B"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "路由器隔离广播域。图中两个路由器的各接口分别连接不同网段，共形成 4 个广播域。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "inline_11.png",
+      "images": [
+        "inline_11.png"
+      ],
+      "source_id": "EXAM-022"
+    },
+    {
+      "id": 248,
+      "seq": 248,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第23题",
+      "stem": "下面不属于网络拓扑结构的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "环型结构"
+        },
+        {
+          "key": "B",
+          "text": "总线结构"
+        },
+        {
+          "key": "C",
+          "text": "层次结构"
+        },
+        {
+          "key": "D",
+          "text": "网状结构"
+        }
+      ],
+      "answer": "C",
+      "answer_keys": [
+        "C"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "环型、总线型、网状型都是网络拓扑结构；层次结构不是基本拓扑类型。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-023"
+    },
+    {
+      "id": 249,
+      "seq": 249,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第24题",
+      "stem": "在同一个信道上的同一时刻，能够进行双向数据传送的通信方式是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "单工通信"
+        },
+        {
+          "key": "B",
+          "text": "半双工通信"
+        },
+        {
+          "key": "C",
+          "text": "全双工通信"
+        },
+        {
+          "key": "D",
+          "text": "上述三种均不是"
+        }
+      ],
+      "answer": "C",
+      "answer_keys": [
+        "C"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "同一信道同一时刻能够双向传输，是全双工通信。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-024"
+    },
+    {
+      "id": 250,
+      "seq": 250,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第25题",
+      "stem": "VRP结构定义了很多命令行视图，“< >”代表（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "用户视图"
+        },
+        {
+          "key": "B",
+          "text": "系统视图"
+        },
+        {
+          "key": "C",
+          "text": "端口视图"
+        },
+        {
+          "key": "D",
+          "text": "协议视图"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "华为 VRP 中，尖括号 < > 表示用户视图；方括号 [ ] 表示系统视图。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-025"
+    },
+    {
+      "id": 251,
+      "seq": 251,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第26题",
+      "stem": "WLAN标准是（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "IEEE 802.11"
+        },
+        {
+          "key": "B",
+          "text": "IEEE 802.1q"
+        },
+        {
+          "key": "C",
+          "text": "IEEE 802.1w"
+        },
+        {
+          "key": "D",
+          "text": "IEEE 802.1d"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "WLAN 的主要标准是 IEEE 802.11 系列。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-026"
+    },
+    {
+      "id": 252,
+      "seq": 252,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第27题",
+      "stem": "192.168.1.0 使用掩码 255.255.255.240 划分子网。若允许使用全0/全1的子网，则能提供子网数为（ ）,每个子网内可用主机地址数为（ ）。",
+      "options": [
+        {
+          "key": "A",
+          "text": "14;14"
+        },
+        {
+          "key": "B",
+          "text": "16;14"
+        },
+        {
+          "key": "C",
+          "text": "254;6"
+        },
+        {
+          "key": "D",
+          "text": "14;62"
+        }
+      ],
+      "answer": "B",
+      "answer_keys": [
+        "B"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "/28 有 4 位子网位和 4 位主机位；允许全 0、全 1 子网时有 2^4=16 个子网，每个子网可用主机数为 2^4-2=14。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-027"
+    },
+    {
+      "id": 253,
+      "seq": 253,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第28题",
+      "stem": "三层交换机是工作在（ ）的设备。",
+      "options": [
+        {
+          "key": "A",
+          "text": "网络层"
+        },
+        {
+          "key": "B",
+          "text": "传输层"
+        },
+        {
+          "key": "C",
+          "text": "会话层"
+        },
+        {
+          "key": "D",
+          "text": "数据链路层"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "三层交换机具有路由功能，工作在网络层。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-028"
+    },
+    {
+      "id": 254,
+      "seq": 254,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第29题",
+      "stem": "在 华为系列以太网交换机上配置 trunk 端口类型的命令正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "[Quidway-Ethernet0/1] port link-type trunk"
+        },
+        {
+          "key": "B",
+          "text": "[Quidway] port link-type trunk"
+        },
+        {
+          "key": "C",
+          "text": "[Quidway-Ethernet0/1] port trunk permit vlan all"
+        },
+        {
+          "key": "D",
+          "text": "[Quidway-Ethernet0/1] port trunk pvid vlan_id"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "Trunk 类型配置在接口视图下，正确命令是 [Quidway-Ethernet0/1] port link-type trunk。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-029"
+    },
+    {
+      "id": 255,
+      "seq": 255,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "单选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第30题",
+      "stem": "在华为 路由器上任一命令视图下，键入（ ）键可以获取该命令视图下所有的命令及其简单描述。",
+      "options": [
+        {
+          "key": "A",
+          "text": "?"
+        },
+        {
+          "key": "B",
+          "text": "!"
+        },
+        {
+          "key": "C",
+          "text": "/"
+        },
+        {
+          "key": "D",
+          "text": "\\"
+        }
+      ],
+      "answer": "A",
+      "answer_keys": [
+        "A"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "在华为路由器命令视图下输入 ?，可列出该视图下的所有命令及简单说明。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-030"
+    },
+    {
+      "id": 256,
+      "seq": 256,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "多选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第31题",
+      "stem": "ping 192.168.3.4的结果全是Request timed out 下面表述正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "网络可能没有IP为192.168.3.4的主机"
+        },
+        {
+          "key": "B",
+          "text": "本计算机可能没有联网"
+        },
+        {
+          "key": "C",
+          "text": "网络时好时坏"
+        },
+        {
+          "key": "D",
+          "text": "网络中线路可能有故障"
+        }
+      ],
+      "answer": "ABD",
+      "answer_keys": [
+        "A",
+        "B",
+        "D"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "全部超时可能是目的主机不存在、本机未联网或线路故障；网络时好时坏通常表现为时通时断，不符合“全是超时”。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-031"
+    },
+    {
+      "id": 257,
+      "seq": 257,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "多选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第32题",
+      "stem": "VLAN 划分的方法包括（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "基于端口的划分"
+        },
+        {
+          "key": "B",
+          "text": "基于 MAC 地址的划分"
+        },
+        {
+          "key": "C",
+          "text": "基于端口属性的划分"
+        },
+        {
+          "key": "D",
+          "text": "基于协议的划分"
+        },
+        {
+          "key": "E",
+          "text": "基于子网的划分"
+        }
+      ],
+      "answer": "ABDE",
+      "answer_keys": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "VLAN 可按端口、MAC 地址、协议、子网等方法划分；“基于端口属性”不是独立的 VLAN 划分方法。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-032"
+    },
+    {
+      "id": 258,
+      "seq": 258,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "多选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第33题",
+      "stem": "交换机的分类按照应用规模可分为（）、（）和（）交换机。",
+      "options": [
+        {
+          "key": "A",
+          "text": "工作组级"
+        },
+        {
+          "key": "B",
+          "text": "部门级"
+        },
+        {
+          "key": "C",
+          "text": "企业级"
+        },
+        {
+          "key": "D",
+          "text": "ATM"
+        }
+      ],
+      "answer": "ABC",
+      "answer_keys": [
+        "A",
+        "B",
+        "C"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "交换机按应用规模分为工作组级、部门级和企业级交换机；ATM 属于另一种技术分类。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-033"
+    },
+    {
+      "id": 259,
+      "seq": 259,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "多选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第34题",
+      "stem": "VLAN 划分的方法包括（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "基于端口的划分"
+        },
+        {
+          "key": "B",
+          "text": "基于 MAC 地址的划分"
+        },
+        {
+          "key": "C",
+          "text": "基于网络层划分"
+        },
+        {
+          "key": "D",
+          "text": "基于IP组播划分"
+        },
+        {
+          "key": "E",
+          "text": "基于策略划分"
+        }
+      ],
+      "answer": "ABCDE",
+      "answer_keys": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "VLAN 可按端口、MAC 地址、网络层、IP 组播、策略等多种方式划分。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-034"
+    },
+    {
+      "id": 260,
+      "seq": 260,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "多选题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第35题",
+      "stem": "下面关于 IP 地址说法正确的是（ ）",
+      "options": [
+        {
+          "key": "A",
+          "text": "每一个IP地址包括两部分：网络地址和主机地址"
+        },
+        {
+          "key": "B",
+          "text": "最小的IPv4地址值为 0.0.0.0 ，最大的地址值为255.255.255.255"
+        },
+        {
+          "key": "C",
+          "text": "使用32位的二进制地址，每个地址由点分隔的8位二进制数组"
+        },
+        {
+          "key": "D",
+          "text": "IP 地址掩码与IP地址逐位进行与操作，结果为0的部分为主机位"
+        }
+      ],
+      "answer": "ABCD",
+      "answer_keys": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "IPv4 地址由网络地址和主机地址组成，是 32 位点分十进制数；掩码与 IP 逐位与运算可得到网络地址，主机位对应掩码中的 0。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-035"
+    },
+    {
+      "id": 261,
+      "seq": 261,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "判断题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第36题",
+      "stem": "交换机是共享带宽的网络设备",
+      "options": [],
+      "answer": "错误",
+      "answer_keys": [
+        "错误"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "交换机每个端口独享带宽，是独享带宽设备；集线器才是共享带宽设备。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-036"
+    },
+    {
+      "id": 262,
+      "seq": 262,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "判断题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第37题",
+      "stem": "ipconfig命令可以查看计算机IP地址",
+      "options": [],
+      "answer": "正确",
+      "answer_keys": [
+        "正确"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "ipconfig 命令可以查看本机 IP 地址、子网掩码、网关等配置。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-037"
+    },
+    {
+      "id": 263,
+      "seq": 263,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "判断题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第38题",
+      "stem": "UDP提供的是一种端到端的、可靠的、无连接的服务",
+      "options": [],
+      "answer": "错误",
+      "answer_keys": [
+        "错误"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "UDP 是无连接协议，但不保证可靠交付，题目中的“可靠”错误。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-038"
+    },
+    {
+      "id": 264,
+      "seq": 264,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "判断题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第39题",
+      "stem": "广播域是指本地广播包所能到达的一个网络范围。交换机的所有物理端口不在同一个冲突域，同一VLAN 的物理端口也不在同一个广播域。",
+      "options": [],
+      "answer": "错误",
+      "answer_keys": [
+        "错误"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "交换机各端口属于不同的冲突域，但同一 VLAN 的端口属于同一个广播域。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-039"
+    },
+    {
+      "id": 265,
+      "seq": 265,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "判断题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第40题",
+      "stem": "非屏蔽双绞线较屏蔽双绞线具有更强的抗干扰能力，传输距离更远。",
+      "options": [],
+      "answer": "错误",
+      "answer_keys": [
+        "错误"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "屏蔽双绞线比非屏蔽双绞线抗干扰能力更强、传输距离更远，题目说反了。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-040"
+    },
+    {
+      "id": 266,
+      "seq": 266,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "判断题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第41题",
+      "stem": "星型、总线型和环型三种网络上只要有一个节点发生故障就可能使整个网络瘫痪。（ ）",
+      "options": [],
+      "answer": "错误",
+      "answer_keys": [
+        "错误"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "星型拓扑中单个普通节点故障通常不影响整个网络；总线型和环型也不能一概而论，说法过于绝对。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-041"
+    },
+    {
+      "id": 267,
+      "seq": 267,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "判断题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第42题",
+      "stem": "集线器只能采用半双工通信的方式进行传输，而交换机则采用全双工通信的方式来传输数据。（ ）",
+      "options": [],
+      "answer": "错误",
+      "answer_keys": [
+        "错误"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "集线器只能半双工，但交换机既可以全双工也可以半双工，题目中的绝对说法错误。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-042"
+    },
+    {
+      "id": 268,
+      "seq": 268,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "判断题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第43题",
+      "stem": "复杂网络环境中，一般会使用动态路由协议来生成动态路由。（ ）",
+      "options": [],
+      "answer": "正确",
+      "answer_keys": [
+        "正确"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "复杂网络环境通常使用动态路由协议自动生成和维护动态路由。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-043"
+    },
+    {
+      "id": 269,
+      "seq": 269,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "判断题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第44题",
+      "stem": "光纤只能单向传输信号，若作为数据传输介质，应由两根光纤组成一对信号线，一根用于发送数据，另外一根用于接收数据。（ ）",
+      "options": [],
+      "answer": "错误",
+      "answer_keys": [
+        "错误"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "光纤虽然常用于收发各一根，但光纤本身并非只能单向传输，题目说法错误。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-044"
+    },
+    {
+      "id": 270,
+      "seq": 270,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "判断题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第45题",
+      "stem": "port access vlan 命令用来把Access 端口加入到指定的VLAN 中，其中指定VLAN 必须存在。（ ）",
+      "options": [],
+      "answer": "正确",
+      "answer_keys": [
+        "正确"
+      ],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "port access vlan（或 port default vlan）用于将 Access 端口加入指定 VLAN，指定 VLAN 需已存在。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-045"
+    },
+    {
+      "id": 271,
+      "seq": 271,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "填空题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第46题",
+      "stem": "网络协议通常由语义、语法和{{blank}}三要素组成",
+      "options": [],
+      "answer": "时序",
+      "answer_keys": [],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "网络协议三要素是语法、语义和时序（同步）。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-046"
+    },
+    {
+      "id": 272,
+      "seq": 272,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "填空题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第47题",
+      "stem": "默认情况下，交换机上的每个端口属于一个冲突域，不同的端口属于不同 冲突域，交换机上所有的端口属于同一个{{blank}}域。",
+      "options": [],
+      "answer": "广播",
+      "answer_keys": [],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "交换机所有端口默认属于同一个广播域，每个端口是独立的冲突域。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-047"
+    },
+    {
+      "id": 273,
+      "seq": 273,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "填空题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第48题",
+      "stem": "若存在一个IP地址192.168.1.5/28，则其掩码采用点分十进制法可表示为{{blank}}。",
+      "options": [],
+      "answer": "255.255.255.240",
+      "answer_keys": [],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "/28 的前 28 位为 1，后 4 位为 0，即 255.255.255.240。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-048"
+    },
+    {
+      "id": 274,
+      "seq": 274,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "填空题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第49题",
+      "stem": "TCP/IP模型分为4层，物理地址与网络接口层有关，逻辑地址与网络层有关，端口地址与{{blank}}层有关。",
+      "options": [],
+      "answer": "传输",
+      "answer_keys": [],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "端口地址属于传输层地址；逻辑地址（IP）属于网络层，物理地址属于网络接口层。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-049"
+    },
+    {
+      "id": 275,
+      "seq": 275,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "填空题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第50题",
+      "stem": "DHCP中文翻译为{{blank}}。",
+      "options": [],
+      "answer": "动态主机配置协议",
+      "answer_keys": [],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "DHCP 的英文全称是 Dynamic Host Configuration Protocol，中文为动态主机配置协议。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-050"
+    },
+    {
+      "id": 276,
+      "seq": 276,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "填空题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第51题",
+      "stem": "CSMA/CD 的工作过程可归结为先听后发、{{blank}}、冲突等待、空闲发送。",
+      "options": [],
+      "answer": "边听边发",
+      "answer_keys": [],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "CSMA/CD 的过程可概括为：先听后发、边听边发、冲突停发（等待）、空闲重发。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-051"
+    },
+    {
+      "id": 277,
+      "seq": 277,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "填空题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第52题",
+      "stem": "数据传输的同步方式分为同步传输和{{blank}}。",
+      "options": [],
+      "answer": "异步传输",
+      "answer_keys": [],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "数据传输按同步方式分为同步传输和异步传输。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-052"
+    },
+    {
+      "id": 278,
+      "seq": 278,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "填空题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第53题",
+      "stem": "计算机网络发展的标准化阶段的主要成果是{{blank}}和TCP/IP。",
+      "options": [],
+      "answer": "OSI参考模型",
+      "answer_keys": [],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "计算机网络标准化阶段的主要成果是 OSI 参考模型和 TCP/IP 协议体系。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-053"
+    },
+    {
+      "id": 279,
+      "seq": 279,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "填空题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第54题",
+      "stem": "NAT 是将私有IP地址转化或翻译为{{blank}}的过程。",
+      "options": [],
+      "answer": "公网IP地址",
+      "answer_keys": [],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "NAT 将私有 IP 地址转换为公有/公网 IP 地址，使内网主机能够访问外部网络。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-054"
+    },
+    {
+      "id": 280,
+      "seq": 280,
+      "chapter": "综合练习",
+      "chapter_label": "EXAM · 综合练习",
+      "chapter_short": "EXAM",
+      "chapter_range": "exam",
+      "chapter_order": 6,
+      "type": "填空题",
+      "topic": "综合练习",
+      "origin": "练习题",
+      "source_ref": "练习题第55题",
+      "stem": "计算机网络的基本功能是数据通信，核心功能是{{blank}}。",
+      "options": [],
+      "answer": "资源共享",
+      "answer_keys": [],
+      "original_answer": "—",
+      "original_correct": true,
+      "explanation": "计算机网络的基本功能是数据通信，核心功能是资源共享。",
+      "review_status": "正确",
+      "review_note": "",
+      "score": "—",
+      "image": "",
+      "images": [],
+      "source_id": "EXAM-055"
     }
   ]
 }
