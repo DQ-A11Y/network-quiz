@@ -7,11 +7,12 @@
 - 判断 60 题
 - 填空 30 题
 - 主观题 25 题
-- 6 个知识域：PC1 网络基础、SW1 局域网与交换、R1 IP 与路由、SRV 应用与安全、LAB 设备配置、EXAM 综合练习
+- 6 个知识域：PC1 网络基础、SW1 局域网与交换、R1 IP 与路由、SRV 应用与安全、LAB 设备配置、REVIEW 期末复习专项
 
 ## 特点
 
 - eNSP 风格：网络拓扑 + CLI 控制台
+- 首页提供“期末复习专项”入口，可一键刷完新增的 55 道练习题
 - 点击拓扑设备可直接进入对应知识域
 - 支持 CLI 命令：`help`、`topo`、`use`、`type`、`start`、`next`、`prev`、`answer`、`hint`、`progress`
 - 每题带答案、详解和题目图片
@@ -46,7 +47,7 @@
 ```text
 help                         显示命令
 topo                         查看拓扑设备
-use pc|sw|r|srv|lab|exam|all 切换知识域
+use pc|sw|r|srv|lab|review|all 切换知识域
 type single|multi|judge|fill|subjective|all
 start 20                     按当前筛选开始 20 题
 start all                    开始当前筛选下全部题目

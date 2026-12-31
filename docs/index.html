@@ -33,7 +33,7 @@
           <div class="hero-copy">
             <span class="eyebrow">NETWORK LAB · LOCAL STORAGE · GITHUB PAGES</span>
             <h1>把 <span id="heroTotal">280</span> 道网络题<br><em>在拓扑和命令行里刷完</em></h1>
-            <p class="hero-desc">从 PC1、SW1、R1、SRV、LAB 到 EXAM，按知识域进入练习。支持单选、多选、判断、填空、主观题，带答案与详解；下方 CLI 控制台可以用命令切题、开练、看答案。</p>
+            <p class="hero-desc">从 PC1、SW1、R1、SRV、LAB 到期末复习专项，按知识域进入练习。支持单选、多选、判断、填空、主观题，带答案与详解；下方 CLI 控制台可以用命令切题、开练、看答案。</p>
             <div class="hero-actions">
               <button class="btn btn-primary btn-large" id="heroStartBtn" type="button">开始刷题</button>
               <button class="btn btn-ghost btn-large" id="heroRandomBtn" type="button">随机 20 题</button>
@@ -53,6 +53,27 @@
               <div class="mini-stat"><strong id="homeFav">0</strong><span>收藏</span></div>
             </div>
           </aside>
+        </section>
+
+        <section class="final-review card" id="finalReviewSection">
+          <div class="final-review-copy">
+            <span class="eyebrow">FINAL REVIEW · 55 QUESTIONS</span>
+            <h2>期末复习专项</h2>
+            <p>把《计算机网络》练习题 55 题单独做成期末复习入口：单选 30、多选 5、判断 10、填空 10。可顺序刷完整套，或随机抽 20 题。</p>
+            <div class="final-review-meta">
+              <span class="chip extra">55题</span>
+              <span class="chip">答案与解析</span>
+              <span class="chip">含拓扑图</span>
+            </div>
+            <div class="final-review-progress">
+              <span id="finalReviewProgressText">已练 0 / 55 题 · 正确率 0%</span>
+              <div class="final-review-bar"><i id="finalReviewProgressBar"></i></div>
+            </div>
+          </div>
+          <div class="final-review-actions">
+            <button class="btn btn-primary btn-large" id="finalReviewStart" type="button">开始 55 题</button>
+            <button class="btn btn-ghost btn-large" id="finalReviewRandom" type="button">随机 20 题</button>
+          </div>
         </section>
 
         <section class="topology-panel card">
@@ -93,7 +114,7 @@
                 <span class="node-ico">LAB</span><strong>LAB</strong><small>设备配置 · 20题</small>
               </button>
               <button class="topo-node node-exam" data-order="6" type="button">
-                <span class="node-ico">EXAM</span><strong>EXAM</strong><small>综合练习 · 55题</small>
+                <span class="node-ico">REV</span><strong>期末复习</strong><small>专项 · 55题</small>
               </button>
             </div>
             <div class="topology-side">
@@ -108,7 +129,7 @@
               </div>
               <div class="topo-cmd">
                 <span class="cmd-prompt">NetLab&gt;</span>
-                <span>help / use pc|sw|r|srv|lab|exam / start 20</span>
+                <span>help / use pc|sw|r|srv|lab|review / start 20</span>
               </div>
             </div>
           </div>

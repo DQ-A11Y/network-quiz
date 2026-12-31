@@ -256,10 +256,21 @@
     });
   }
 
+  function renderFinalReview() {
+    const chapter = chapterOf(6);
+    if (!chapter) return;
+    const stats = chapterStats(chapter);
+    const text = $('#finalReviewProgressText');
+    if (text) text.textContent = `已练 ${stats.done} / ${stats.total} 题 · 正确率 ${stats.accuracy}%`;
+    const bar = $('#finalReviewProgressBar');
+    if (bar) bar.style.width = `${stats.total ? Math.round((stats.done / stats.total) * 100) : 0}%`;
+  }
+
   function renderHome() {
     if (!state.meta) return;
     updateBadges();
     renderChapters();
+    renderFinalReview();
     renderRecentWrong();
   }
 
@@ -402,6 +413,13 @@
     saveSettings();
     populateSelects();
     startBySettings();
+  }
+
+  function startFinalReview(count = 'all', random = false) {
+    let list = state.questions.filter((q) => q.chapter_range === 'exam');
+    if (random) list = shuffle(list);
+    if (count !== 'all') list = list.slice(0, Number(count));
+    startSession(list, '期末复习 · 《计算机网络》练习题', 'practice', random ? '随机顺序' : '顺序练习');
   }
 
   function startSession(list, title, mode, modeLabel) {
@@ -846,7 +864,7 @@
     termWrite('可用命令：', 'muted');
     termWrite('  help / ?                    显示命令列表');
     termWrite('  topo                        查看拓扑设备与题目数量');
-    termWrite('  use <pc|sw|r|srv|lab|exam|all>   切换知识域');
+    termWrite('  use <pc|sw|r|srv|lab|exam|review|all>   切换知识域');
     termWrite('  type <single|multi|judge|fill|subjective|all>  切换题型');
     termWrite('  start [数量|all]            按当前筛选开始练习');
     termWrite('  next / prev                 下一题 / 上一题');
@@ -860,13 +878,13 @@
 
   function terminalUse(value) {
     const v = String(value || '').toLowerCase();
-    const map = { pc: 1, sw: 2, r: 3, srv: 4, lab: 5, exam: 6 };
+    const map = { pc: 1, sw: 2, r: 3, srv: 4, lab: 5, exam: 6, review: 6 };
     let order;
     if (v === 'all') order = 'all';
     else if (map[v]) order = String(map[v]);
     else if (/^[1-6]$/.test(v)) order = v;
     else {
-      termWrite('设备不存在。可用：pc / sw / r / srv / lab / exam / all');
+      termWrite('设备不存在。可用：pc / sw / r / srv / lab / review / all');
       return;
     }
     state.settings.scope = order;
@@ -1018,6 +1036,8 @@
   }
 
   function bindEvents() {
+    $('#finalReviewStart').addEventListener('click', () => startFinalReview('all', false));
+    $('#finalReviewRandom').addEventListener('click', () => startFinalReview('20', true));
     $('#heroStartBtn').addEventListener('click', startBySettings);
     $('#startBtn').addEventListener('click', startBySettings);
     $('#heroRandomBtn').addEventListener('click', () => {
